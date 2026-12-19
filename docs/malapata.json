@@ -1,38 +1,11 @@
 {
   "schema": 1,
   "game": "malapata",
-  "issued": "2026-12-19T05:40:05Z",
+  "issued": "2026-12-19T05:48:06Z",
   "expires": "2027-12-19T00:00:00Z",
   "android": {
     "latest": {
-      "version": "1.0.1",
-      "build": 5
-    },
-    "minimum": {
       "version": "1.0.0",
-      "build": 1
-    },
-    "storeUrl": "",
-    "history": [
-      {
-        "version": "1.0.1",
-        "notes": {
-          "es": "Prueba de actualización. Puedes seguir jugando sin instalar nada.",
-          "en": "Update test. You can keep playing without installing anything."
-        }
-      },
-      {
-        "version": "1.0.0",
-        "notes": {
-          "es": "Controles táctiles personalizables, guardado local y partidas transferibles entre dispositivos.",
-          "en": "Customizable touch controls, local saves and transferable progress across devices."
-        }
-      }
-    ]
-  },
-  "ios": {
-    "latest": {
-      "version": "1.0.1",
       "build": 4
     },
     "minimum": {
@@ -42,27 +15,57 @@
     "storeUrl": "",
     "history": [
       {
-        "version": "1.0.1",
-        "notes": {
-          "es": "Prueba de actualización. Puedes seguir jugando sin instalar nada.",
-          "en": "Update test. You can keep playing without installing anything."
-        }
-      },
-      {
         "version": "1.0.0",
         "notes": {
-          "es": "Controles táctiles personalizables, guardado local y partidas transferibles entre dispositivos.",
+          "es": "Controles tÃ¡ctiles personalizables, guardado local y partidas transferibles entre dispositivos.",
           "en": "Customizable touch controls, local saves and transferable progress across devices."
         }
       }
     ]
   },
-  "notice": {
-    "from": "2026-12-19T05:40:05Z",
-    "until": "2026-12-19T06:42:05Z",
-    "text": {
-      "es": "¡Nueva versión disponible! Prueba 1.0.1. Revisa Ajustes → Opciones móviles → Actualizaciones.",
-      "en": "New version available! Test 1.0.1. Check Settings → Mobile settings → Updates."
+  "ios": {
+    "latest": {
+      "version": "1.0.0",
+      "build": 3
+    },
+    "minimum": {
+      "version": "1.0.0",
+      "build": 1
+    },
+    "storeUrl": "",
+    "history": [
+      {
+        "version": "1.0.0",
+        "notes": {
+          "es": "Controles tÃ¡ctiles personalizables, guardado local y partidas transferibles entre dispositivos.",
+          "en": "Customizable touch controls, local saves and transferable progress across devices."
+        }
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "first-jump-01",
+      "announce": true,
+      "from": "2026-12-19T05:48:06Z",
+      "until": "2027-12-19T00:00:00Z",
+      "title": {
+        "es": "¡Que no te engañe el suelo!",
+        "en": "Don’t trust the ground!"
+      },
+      "body": {
+        "es": "La urraca se llevó la última zanahoria de Mora. Persíguela por seis mundos y fíjate bien dónde aterrizas. Si una plataforma se cae, espera un poco… quizá regrese.",
+        "en": "The magpie stole Mora’s last carrot. Chase her across six worlds and watch where you land. If a platform falls, give it a moment… it might come back."
+      },
+      "image": {
+        "es": "images/jump-es.png",
+        "en": "images/jump-en.png"
+      },
+      "label": {
+        "es": "Ver en itch.io",
+        "en": "View on itch.io"
+      },
+      "url": "https://oakisland.itch.io/mala-pata"
     }
-  }
+  ]
 }
