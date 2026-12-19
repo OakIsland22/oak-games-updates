@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "game": "malapata",
-  "issued": "2026-12-19T05:48:06Z",
+  "issued": "2026-12-19T06:39:13Z",
   "expires": "2027-12-19T00:00:00Z",
   "android": {
     "latest": {
@@ -17,7 +17,7 @@
       {
         "version": "1.0.0",
         "notes": {
-          "es": "Controles tÃ¡ctiles personalizables, guardado local y partidas transferibles entre dispositivos.",
+          "es": "Controles táctiles personalizables, guardado local y partidas transferibles entre dispositivos.",
           "en": "Customizable touch controls, local saves and transferable progress across devices."
         }
       }
@@ -37,7 +37,7 @@
       {
         "version": "1.0.0",
         "notes": {
-          "es": "Controles tÃ¡ctiles personalizables, guardado local y partidas transferibles entre dispositivos.",
+          "es": "Controles táctiles personalizables, guardado local y partidas transferibles entre dispositivos.",
           "en": "Customizable touch controls, local saves and transferable progress across devices."
         }
       }
