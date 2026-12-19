@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "game": "malapata",
-  "issued": "2026-12-18T00:00:00Z",
+  "issued": "2026-12-19T05:40:05Z",
   "expires": "2027-12-19T00:00:00Z",
   "android": {
     "latest": {
-      "version": "1.0.0",
-      "build": 3
+      "version": "1.0.1",
+      "build": 5
     },
     "minimum": {
       "version": "1.0.0",
@@ -14,6 +14,13 @@
     },
     "storeUrl": "",
     "history": [
+      {
+        "version": "1.0.1",
+        "notes": {
+          "es": "Prueba de actualización. Puedes seguir jugando sin instalar nada.",
+          "en": "Update test. You can keep playing without installing anything."
+        }
+      },
       {
         "version": "1.0.0",
         "notes": {
@@ -25,8 +32,8 @@
   },
   "ios": {
     "latest": {
-      "version": "1.0.0",
-      "build": 1
+      "version": "1.0.1",
+      "build": 4
     },
     "minimum": {
       "version": "1.0.0",
@@ -35,6 +42,13 @@
     "storeUrl": "",
     "history": [
       {
+        "version": "1.0.1",
+        "notes": {
+          "es": "Prueba de actualización. Puedes seguir jugando sin instalar nada.",
+          "en": "Update test. You can keep playing without installing anything."
+        }
+      },
+      {
         "version": "1.0.0",
         "notes": {
           "es": "Controles táctiles personalizables, guardado local y partidas transferibles entre dispositivos.",
@@ -42,5 +56,13 @@
         }
       }
     ]
+  },
+  "notice": {
+    "from": "2026-12-19T05:40:05Z",
+    "until": "2026-12-19T06:42:05Z",
+    "text": {
+      "es": "¡Nueva versión disponible! Prueba 1.0.1. Revisa Ajustes → Opciones móviles → Actualizaciones.",
+      "en": "New version available! Test 1.0.1. Check Settings → Mobile settings → Updates."
+    }
   }
 }
